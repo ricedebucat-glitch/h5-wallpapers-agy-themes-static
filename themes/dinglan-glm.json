@@ -1,0 +1,30 @@
+{
+  "id": "dinglan-glm",
+  "label": "定澜 · 白鹤滩",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1117",
+    "foreground": "#f3f4f6",
+    "primary": "#60a5fa",
+    "primaryForeground": "#0b0f17",
+    "codeForeground": "#e5e7eb",
+    "sidebar": "#0c0e13",
+    "card": "#161922",
+    "border": "#ffffff1a",
+    "cardBorder": "#ffffff22",
+    "link": "#60a5fa"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/dinglan-glm_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/dinglan-glm_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
