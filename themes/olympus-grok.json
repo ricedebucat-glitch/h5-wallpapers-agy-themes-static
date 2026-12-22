@@ -1,0 +1,30 @@
+{
+  "id": "olympus-grok",
+  "label": "奥林匹斯 · 云巅神座",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e0c10",
+    "foreground": "#f5efe9",
+    "primary": "#f59e42",
+    "primaryForeground": "#140c06",
+    "codeForeground": "#ebe3dc",
+    "sidebar": "#0a090c",
+    "card": "#171319",
+    "border": "#ffffff1a",
+    "cardBorder": "#ffffff22",
+    "link": "#7ec4f8"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/olympus-grok_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/olympus-grok_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
