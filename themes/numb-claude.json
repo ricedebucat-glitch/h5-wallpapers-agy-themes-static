@@ -1,0 +1,30 @@
+{
+  "id": "numb-claude",
+  "label": "NUMB · 麻木 (Claude)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121417",
+    "foreground": "#eceff3",
+    "primary": "#c96a42",
+    "primaryForeground": "#140c08",
+    "codeForeground": "#e2e6ec",
+    "sidebar": "#0d0f12",
+    "card": "#191c21",
+    "border": "#ffffff1a",
+    "cardBorder": "#ffffff22",
+    "link": "#7ba0d8"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/numb-claude_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/numb-claude_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
