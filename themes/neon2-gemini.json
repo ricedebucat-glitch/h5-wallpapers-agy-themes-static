@@ -1,0 +1,30 @@
+{
+  "id": "neon2-gemini",
+  "label": "午夜波段 · Gemini Neon 2.0",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e1218",
+    "foreground": "#f2ece6",
+    "primary": "#ff6a28",
+    "primaryForeground": "#180a04",
+    "codeForeground": "#e8e2dc",
+    "sidebar": "#090c11",
+    "card": "#151a22",
+    "border": "#ff9e661f",
+    "cardBorder": "#ff9e662b",
+    "link": "#ff9a5c"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/neon2-gemini_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/neon2-gemini_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

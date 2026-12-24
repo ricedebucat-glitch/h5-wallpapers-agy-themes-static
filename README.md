@@ -1,11 +1,11 @@
-# H5 Wallpapers · 4K 静帧主题包 (22 Themes)
+# H5 Wallpapers · 4K 静帧主题包 (23 Themes)
 
-22 native 4K (3840x2160) WebP masterpiece themes for Google Antigravity (NUMB Claude, Olympus Grok, Dual Sovereign, Zhenhai, Lingxing, Zhuxing, Wangyu, Dinglan, Wentian, Huixing, Jinghai, Bathory, Blackwall, Last Bus, Opus, etc.), adapted from ricedebucat-glitch/h5-wallpapers.
+23 native 4K (3840x2160) WebP masterpiece themes for Google Antigravity (Midnight FM Gemini Neon 2.0, NUMB Claude, Olympus Grok, Dual Sovereign, Zhenhai, Lingxing, Zhuxing, Wangyu, Dinglan, Wentian, Huixing, Jinghai, Bathory, Blackwall, Last Bus, Opus, etc.), adapted from ricedebucat-glitch/h5-wallpapers.
 
 - **上游原作仓库**：[`ricedebucat-glitch/h5-wallpapers`](https://github.com/ricedebucat-glitch/h5-wallpapers)
 - **安装方式**：将本仓库克隆或解压到 `~/.gemini/config/plugins/h5-wallpapers-static`，在 Antigravity 中开启插件并点选主题 **Apply** 即可。
 
-## 包含主题（共 22 套）
+## 包含主题（共 23 套）
 
 | 主题名称 | 模式 | 资源 |
 |---|---|---|
@@ -22,6 +22,7 @@
 | 镜海 · 千问 | `dark` | `assets/jinghai-qwen_chat.webp` |
 | 聆星 · FAST 500M | `dark` | `assets/lingxing-qwen_chat.webp` |
 | 末班 · Last Bus | `dark` | `assets/moban-gpt4o_chat.webp` |
+| 午夜波段 · Gemini Neon 2.0 | `dark` | `assets/neon2-gemini_chat.webp` |
 | NUMB · 麻木 (Claude) | `dark` | `assets/numb-claude_chat.webp` |
 | 奥林匹斯 · 云巅神座 | `dark` | `assets/olympus-grok_chat.webp` |
 | Opus · 落笔之前 | `dark` | `assets/opus-claude_chat.webp` |
