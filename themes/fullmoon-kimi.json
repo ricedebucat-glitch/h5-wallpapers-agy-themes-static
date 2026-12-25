@@ -1,0 +1,30 @@
+{
+  "id": "fullmoon-kimi",
+  "label": "满月 · Kimi",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0f16",
+    "foreground": "#f0f4ff",
+    "primary": "#9bb4ff",
+    "primaryForeground": "#0a0e1a",
+    "codeForeground": "#e2e8f8",
+    "sidebar": "#090b10",
+    "card": "#131722",
+    "border": "#a8c0ff1f",
+    "cardBorder": "#a8c0ff2b",
+    "link": "#b0c4ff"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/fullmoon-kimi_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/fullmoon-kimi_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

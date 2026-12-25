@@ -1,9 +1,9 @@
 ---
 name: sync-h5-static-themes
-description: Sync and update H5 Wallpapers · 4K 静帧主题包 (21 Themes) directly from GitHub (`ricedebucat-glitch/h5-wallpapers-agy-themes-static`). Trigger when the user asks to update, sync, or list themes from this pack.
+description: Sync and update H5 Wallpapers · 4K 静帧主题包 (25 Themes) directly from GitHub (`ricedebucat-glitch/h5-wallpapers-agy-themes-static`). Trigger when the user asks to update, sync, or list themes from this pack.
 ---
 
-# Sync H5 Wallpapers · 4K 静帧主题包 (21 Themes)
+# Sync H5 Wallpapers · 4K 静帧主题包 (25 Themes)
 
 Pull the latest release from `https://github.com/ricedebucat-glitch/h5-wallpapers-agy-themes-static` and overwrite the local plugin folder (`~/.gemini/config/plugins/h5-wallpapers-static`) in place without deleting the folder (to avoid Windows file locks while Antigravity is running).
 

@@ -1,0 +1,30 @@
+{
+  "id": "lunareclipse-kimi",
+  "label": "月食 · Kimi",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090a10",
+    "foreground": "#eceeff",
+    "primary": "#8a7cff",
+    "primaryForeground": "#0c081a",
+    "codeForeground": "#dfe3f5",
+    "sidebar": "#07080c",
+    "card": "#12131d",
+    "border": "#8a7cff21",
+    "cardBorder": "#8a7cff2e",
+    "link": "#a194ff"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/lunareclipse-kimi_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/lunareclipse-kimi_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
