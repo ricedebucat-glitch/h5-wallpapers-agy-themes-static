@@ -1,0 +1,30 @@
+{
+  "id": "mistral-champs-fur",
+  "label": "基督山伯爵 · Mistral",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0d12",
+    "foreground": "#f6f0e8",
+    "primary": "#e6a862",
+    "primaryForeground": "#140e08",
+    "codeForeground": "#ece4da",
+    "sidebar": "#08090d",
+    "card": "#13161e",
+    "border": "#e6a86222",
+    "cardBorder": "#e6a86230",
+    "link": "#f2be7e"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/mistral-champs-fur_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mistral-champs-fur_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

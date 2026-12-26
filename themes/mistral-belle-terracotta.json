@@ -1,0 +1,30 @@
+{
+  "id": "mistral-belle-terracotta",
+  "label": "茶花女 · Mistral",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0f12",
+    "foreground": "#f6eee8",
+    "primary": "#df6b62",
+    "primaryForeground": "#170b0a",
+    "codeForeground": "#eee3dc",
+    "sidebar": "#090a0d",
+    "card": "#15171c",
+    "border": "#df6b6222",
+    "cardBorder": "#df6b6230",
+    "link": "#ee8c84"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/mistral-belle-terracotta_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mistral-belle-terracotta_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

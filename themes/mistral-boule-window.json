@@ -1,0 +1,30 @@
+{
+  "id": "mistral-boule-window",
+  "label": "羊脂球·烛火雪窗 · Mistral",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e0c0c",
+    "foreground": "#f7efe6",
+    "primary": "#e29a56",
+    "primaryForeground": "#160e08",
+    "codeForeground": "#efe5d8",
+    "sidebar": "#090808",
+    "card": "#181414",
+    "border": "#e29a5622",
+    "cardBorder": "#e29a5630",
+    "link": "#f2b878"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/mistral-boule-window_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mistral-boule-window_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

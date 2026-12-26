@@ -1,0 +1,30 @@
+{
+  "id": "mistral-opera-ribbon",
+  "label": "羊脂球·雪夜马车 · Mistral",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0b0e14",
+    "foreground": "#f6f0ea",
+    "primary": "#dc6e62",
+    "primaryForeground": "#160a0a",
+    "codeForeground": "#eee4dc",
+    "sidebar": "#070a0f",
+    "card": "#131722",
+    "border": "#dc6e6222",
+    "cardBorder": "#dc6e6230",
+    "link": "#ef9284"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/mistral-opera-ribbon_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mistral-opera-ribbon_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

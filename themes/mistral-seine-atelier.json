@@ -1,0 +1,30 @@
+{
+  "id": "mistral-seine-atelier",
+  "label": "巴黎圣母院 · Mistral",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0e0d12",
+    "foreground": "#f5eee8",
+    "primary": "#e29a58",
+    "primaryForeground": "#150e0a",
+    "codeForeground": "#ebe2da",
+    "sidebar": "#09090d",
+    "card": "#16141c",
+    "border": "#e29a5822",
+    "cardBorder": "#e29a5830",
+    "link": "#f0b478"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/mistral-seine-atelier_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mistral-seine-atelier_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

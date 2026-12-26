@@ -1,0 +1,30 @@
+{
+  "id": "mistral-salon-tea",
+  "label": "追忆似水年华 · Mistral",
+  "mode": "dark",
+  "seeds": {
+    "background": "#110d0a",
+    "foreground": "#f7efe4",
+    "primary": "#e8a054",
+    "primaryForeground": "#160e08",
+    "codeForeground": "#efe4d4",
+    "sidebar": "#0c0907",
+    "card": "#19130f",
+    "border": "#e8a05422",
+    "cardBorder": "#e8a05430",
+    "link": "#f2b870"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/mistral-salon-tea_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mistral-salon-tea_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

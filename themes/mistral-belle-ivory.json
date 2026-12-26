@@ -1,0 +1,30 @@
+{
+  "id": "mistral-belle-ivory",
+  "label": "流浪生活 · Mistral",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a0d14",
+    "foreground": "#f6f0e6",
+    "primary": "#e5b26e",
+    "primaryForeground": "#140f08",
+    "codeForeground": "#eee6d8",
+    "sidebar": "#07090e",
+    "card": "#121722",
+    "border": "#e5b26e22",
+    "cardBorder": "#e5b26e30",
+    "link": "#f2c88c"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/mistral-belle-ivory_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/mistral-belle-ivory_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

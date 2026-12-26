@@ -1,10 +1,10 @@
 {
   "name": "h5-wallpapers-static",
-  "displayName": "H5 Wallpapers · 4K 静帧主题包 (25 Themes)",
-  "version": "1.5.0",
-  "description": "25 native 4K (3840x2160) WebP masterpiece themes for Google Antigravity (Full Moon & Lunar Eclipse Kimi, Midnight FM Gemini Neon 2.0, NUMB Claude, Olympus Grok, Dual Sovereign, Zhenhai, Lingxing, Zhuxing, Wangyu, Dinglan, Wentian, Huixing, Jinghai, Bathory, Blackwall, Last Bus, Opus, etc.), adapted from ricedebucat-glitch/h5-wallpapers.",
+  "displayName": "H5 Wallpapers · 4K 静帧主题包 (32 Themes)",
+  "version": "1.6.2",
+  "description": "32 native 4K (3840x2160) WebP masterpiece themes for Google Antigravity (including 7 French Literature Cinema Mistral themes: Proust, Maupassant's Boule de Suif x2, Notre-Dame de Paris, Count of Monte Cristo, La Dame aux Camélias, La Vie errante; plus Full Moon & Lunar Eclipse Kimi, Midnight FM Gemini Neon 2.0, NUMB Claude, Olympus Grok, Dual Sovereign, Zhenhai, Opus, etc.), adapted from ricedebucat-glitch/h5-wallpapers.",
   "suggestedPrompts": [
-    "同步最新的 H5 Wallpapers · 4K 静帧主题包 (25 Themes) 更新",
-    "列出 H5 Wallpapers · 4K 静帧主题包 (25 Themes) 里的全部主题"
+    "同步最新的 H5 Wallpapers · 4K 静帧主题包 (31 Themes) 更新",
+    "列出 H5 Wallpapers · 4K 静帧主题包 (31 Themes) 里的全部主题"
   ]
 }
