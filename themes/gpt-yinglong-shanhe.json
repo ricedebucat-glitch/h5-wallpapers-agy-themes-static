@@ -1,0 +1,30 @@
+{
+  "id": "gpt-yinglong-shanhe",
+  "label": "山河化生 · 应龙 (GPT)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090e0f",
+    "foreground": "#eaf4f1",
+    "primary": "#78c8b4",
+    "primaryForeground": "#081210",
+    "codeForeground": "#dcece7",
+    "sidebar": "#060a0b",
+    "card": "#0f1719",
+    "border": "#78c8b422",
+    "cardBorder": "#78c8b430",
+    "link": "#9de0cf"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/gpt-yinglong-shanhe_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gpt-yinglong-shanhe_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
