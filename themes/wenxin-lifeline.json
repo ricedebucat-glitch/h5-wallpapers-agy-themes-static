@@ -1,0 +1,30 @@
+{
+  "id": "wenxin-lifeline",
+  "label": "生命线 · LIFELINE (文心)",
+  "mode": "light",
+  "seeds": {
+    "background": "#f1f4f6",
+    "foreground": "#1b242c",
+    "primary": "#2ea89a",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#1e2d34",
+    "sidebar": "#e8edf0",
+    "card": "#f8fafb",
+    "border": "#2ea89a28",
+    "cardBorder": "#2ea89a38",
+    "link": "#1f8f82"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/wenxin-lifeline_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/wenxin-lifeline_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.22
+    }
+  }
+}
