@@ -1,0 +1,30 @@
+{
+  "id": "gpt-proust",
+  "label": "追忆似水年华 · 软木墙午夜书房 (GPT)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0b09",
+    "foreground": "#f5ede0",
+    "primary": "#d8a85c",
+    "primaryForeground": "#140e07",
+    "codeForeground": "#ebe0cf",
+    "sidebar": "#090706",
+    "card": "#16120e",
+    "border": "#d8a85c26",
+    "cardBorder": "#d8a85c38",
+    "link": "#ecc37d"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/gpt-proust_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gpt-proust_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
