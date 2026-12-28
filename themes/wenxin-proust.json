@@ -1,0 +1,30 @@
+{
+  "id": "wenxin-proust",
+  "label": "追忆似水年华 · 序章 (文心)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#070a12",
+    "foreground": "#ecf2ff",
+    "primary": "#8fb4ff",
+    "primaryForeground": "#070c18",
+    "codeForeground": "#dce6ff",
+    "sidebar": "#05070e",
+    "card": "#0d1322",
+    "border": "#8fb4ff26",
+    "cardBorder": "#8fb4ff36",
+    "link": "#aac6ff"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/wenxin-proust_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/wenxin-proust_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
