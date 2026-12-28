@@ -1,0 +1,30 @@
+{
+  "id": "grok-paracetamolum",
+  "label": "扑热息痛 · PARACETAMOLUM (Grok)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a0e16",
+    "foreground": "#edf2fa",
+    "primary": "#d8bc8e",
+    "primaryForeground": "#0d1016",
+    "codeForeground": "#dce6f4",
+    "sidebar": "#070a10",
+    "card": "#101622",
+    "border": "#d8bc8e24",
+    "cardBorder": "#d8bc8e34",
+    "link": "#ebd2a8"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/grok-paracetamolum_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/grok-paracetamolum_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
