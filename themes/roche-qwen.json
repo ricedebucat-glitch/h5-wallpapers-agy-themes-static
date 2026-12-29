@@ -1,0 +1,30 @@
+{
+  "id": "roche-qwen",
+  "label": "洛希极限 (千问)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#080c14",
+    "foreground": "#e8f1fc",
+    "primary": "#6db4ff",
+    "primaryForeground": "#06101c",
+    "codeForeground": "#dce9f8",
+    "sidebar": "#060910",
+    "card": "#0e1522",
+    "border": "#6db4ff26",
+    "cardBorder": "#6db4ff3a",
+    "link": "#8cc8ff"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/roche-qwen_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/roche-qwen_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
