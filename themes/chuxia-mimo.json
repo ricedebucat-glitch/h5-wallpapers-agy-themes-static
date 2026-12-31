@@ -1,0 +1,30 @@
+{
+  "id": "chuxia-mimo",
+  "label": "初夏 (MiMo)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#161411",
+    "foreground": "#f7f1e6",
+    "primary": "#f59e56",
+    "primaryForeground": "#1d1208",
+    "codeForeground": "#efe6d8",
+    "sidebar": "#110f0d",
+    "card": "#1e1a15",
+    "border": "#f59e5628",
+    "cardBorder": "#f59e563d",
+    "link": "#ffb878"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/chuxia-mimo_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chuxia-mimo_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
