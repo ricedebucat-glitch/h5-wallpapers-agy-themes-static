@@ -1,0 +1,30 @@
+{
+  "id": "huandai-qwen",
+  "label": "环带 (千问)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a1019",
+    "foreground": "#edf4fc",
+    "primary": "#78b8ff",
+    "primaryForeground": "#06101c",
+    "codeForeground": "#e2ecf8",
+    "sidebar": "#070c14",
+    "card": "#101826",
+    "border": "#78b8ff26",
+    "cardBorder": "#78b8ff3a",
+    "link": "#94caff"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/huandai-qwen_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/huandai-qwen_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
