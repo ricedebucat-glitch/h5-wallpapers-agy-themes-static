@@ -1,0 +1,30 @@
+{
+  "id": "canxiang-mimo",
+  "label": "残响 (MiMo)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d121d",
+    "foreground": "#edf2fc",
+    "primary": "#ffb46e",
+    "primaryForeground": "#1a1108",
+    "codeForeground": "#dce6f8",
+    "sidebar": "#090d16",
+    "card": "#131a29",
+    "border": "#8ec5ff26",
+    "cardBorder": "#ffb46e38",
+    "link": "#8ec5ff"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/canxiang-mimo_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/canxiang-mimo_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
