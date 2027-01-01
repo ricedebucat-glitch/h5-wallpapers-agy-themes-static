@@ -1,0 +1,30 @@
+{
+  "id": "shiyu-kimi",
+  "label": "失语 (Kimi)",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c1119",
+    "foreground": "#e8eef8",
+    "primary": "#9fb8dc",
+    "primaryForeground": "#0b1018",
+    "codeForeground": "#d6e0f0",
+    "sidebar": "#090d14",
+    "card": "#121824",
+    "border": "#9fb8dc28",
+    "cardBorder": "#c4d4ec36",
+    "link": "#a8c4ea"
+  },
+  "syntax": {},
+  "wallpapers": {
+    "home": {
+      "src": "assets/shiyu-kimi_chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shiyu-kimi_chat.webp",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}
